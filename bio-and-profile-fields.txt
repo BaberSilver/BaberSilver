@@ -1,0 +1,3 @@
+Name: Muhammad Baber Ali
+Bio: CS student @ FAST-NUCES | Backend, web, mobile, games, compilers & security | C++, Python, Java, TypeScript | Open to internships
+Location: Faisalabad, Pakistan
