@@ -19,4 +19,4 @@ BS Computer Science student at FAST-NUCES Lahore. I build backend services, web 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/baber-ali-8891142b3/)
+[LinkedIn](https://www.linkedin.com/in/baber-ali-dev/)
