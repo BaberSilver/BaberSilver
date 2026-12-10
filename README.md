@@ -14,6 +14,8 @@
 
 BS Computer Science student at **FAST-NUCES Lahore**. I build backend services, web and mobile apps, games, a compiler and a security tool. I'm looking for internships in software development, backend, web, mobile, game development, compilers and security.
 
+**[See my portfolio](https://babersilver.github.io)**, where my games and compiler run in the browser.
+
 ---
 
 ## Tech Stack
@@ -102,6 +104,7 @@ BS Computer Science student at **FAST-NUCES Lahore**. I build backend services, 
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-00B4D8?style=for-the-badge&logo=githubpages&logoColor=white)](https://babersilver.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/baber-ali-dev/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BaberSilver)
 
