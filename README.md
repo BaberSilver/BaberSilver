@@ -89,7 +89,14 @@ BS Computer Science student at **FAST-NUCES Lahore**. I build backend services, 
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/BaberSilver/Shajra">Shajra</a> · <a href="https://shajra-family.netlify.app">live</a></h3>
+      <p>Private family tree that works offline. Search a name to see how they are related to you, in English or Urdu.</p>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square" alt="PWA" />
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/BaberSilver/habitTrack">habitTrack</a></h3>
       <p>Habit tracker for mobile.</p>
       <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
